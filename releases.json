@@ -2,8 +2,23 @@
   "schemaVersion": 1,
   "product": "Smally for Mac",
   "channel": "stable",
-  "latest": "1.0.14",
+  "latest": "1.1.0",
   "releases": [
+    {
+      "version": "1.1.0",
+      "build": "27",
+      "minimumMacOS": "14.0",
+      "publishedAt": "2026-12-28T09:26:36Z",
+      "releaseUrl": "https://github.com/Stianlars1/smally-macos-releases/releases/tag/v1.1.0",
+      "releaseNotesUrl": "https://github.com/Stianlars1/smally-macos-releases/releases/tag/v1.1.0",
+      "architectures": {
+        "arm64": {
+          "downloadUrl": "https://github.com/Stianlars1/smally-macos-releases/releases/download/v1.1.0/Smally-1.1.0-arm64.dmg",
+          "sha256": "7fec7a33f27cbe68f355afb8c03ee4d69f9bb0b2a978672366bdd99d00e45424",
+          "bytes": 115257909
+        }
+      }
+    },
     {
       "version": "1.0.14",
       "build": "25",
